@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "LandTrust: calibrated tree intelligence and multi-authority ledgers for tamper-evident land registration"
+authors:
+  - family-names: S
+    given-names: Akshya
+    affiliation: "SRM Institute of Science and Technology"
+  - family-names: G
+    given-names: Kalpana
+    affiliation: "SRM Institute of Science and Technology"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/akshya-s/landtrust"

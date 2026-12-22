@@ -1,0 +1,421 @@
+model,seed,typology,recall,n
+Logistic regression,0,double_sale,1.0,89
+Logistic regression,0,impersonation,0.8985507246376812,69
+Logistic regression,0,forged_poa,0.8524590163934426,61
+Logistic regression,0,circular_flip,0.6511627906976745,43
+Logistic regression,0,undervaluation,0.9294117647058824,85
+Logistic regression,0,encumbrance_conceal,0.3448275862068966,58
+Logistic regression,0,synthetic_identity,0.1415929203539823,113
+TMIC v1 (single tree),0,double_sale,1.0,89
+TMIC v1 (single tree),0,impersonation,0.8260869565217391,69
+TMIC v1 (single tree),0,forged_poa,0.8360655737704918,61
+TMIC v1 (single tree),0,circular_flip,0.7674418604651163,43
+TMIC v1 (single tree),0,undervaluation,0.9411764705882353,85
+TMIC v1 (single tree),0,encumbrance_conceal,0.29310344827586204,58
+TMIC v1 (single tree),0,synthetic_identity,0.12389380530973451,113
+Random forest,0,double_sale,1.0,89
+Random forest,0,impersonation,0.9710144927536232,69
+Random forest,0,forged_poa,0.9508196721311475,61
+Random forest,0,circular_flip,0.7906976744186046,43
+Random forest,0,undervaluation,0.9882352941176471,85
+Random forest,0,encumbrance_conceal,0.3620689655172414,58
+Random forest,0,synthetic_identity,0.17699115044247787,113
+Gradient-boosted trees,0,double_sale,1.0,89
+Gradient-boosted trees,0,impersonation,0.9565217391304348,69
+Gradient-boosted trees,0,forged_poa,0.9180327868852459,61
+Gradient-boosted trees,0,circular_flip,0.7674418604651163,43
+Gradient-boosted trees,0,undervaluation,0.9764705882352941,85
+Gradient-boosted trees,0,encumbrance_conceal,0.39655172413793105,58
+Gradient-boosted trees,0,synthetic_identity,0.17699115044247787,113
+Isolation forest (unsup.),0,double_sale,0.6067415730337079,89
+Isolation forest (unsup.),0,impersonation,0.34782608695652173,69
+Isolation forest (unsup.),0,forged_poa,0.5245901639344263,61
+Isolation forest (unsup.),0,circular_flip,0.046511627906976744,43
+Isolation forest (unsup.),0,undervaluation,0.058823529411764705,85
+Isolation forest (unsup.),0,encumbrance_conceal,0.13793103448275862,58
+Isolation forest (unsup.),0,synthetic_identity,0.008849557522123894,113
+Autoencoder (unsup.),0,double_sale,1.0,89
+Autoencoder (unsup.),0,impersonation,0.5652173913043478,69
+Autoencoder (unsup.),0,forged_poa,0.7213114754098361,61
+Autoencoder (unsup.),0,circular_flip,0.6511627906976745,43
+Autoencoder (unsup.),0,undervaluation,0.9411764705882353,85
+Autoencoder (unsup.),0,encumbrance_conceal,0.1896551724137931,58
+Autoencoder (unsup.),0,synthetic_identity,0.02654867256637168,113
+TMIC-X (proposed),0,double_sale,1.0,89
+TMIC-X (proposed),0,impersonation,0.9710144927536232,69
+TMIC-X (proposed),0,forged_poa,0.9180327868852459,61
+TMIC-X (proposed),0,circular_flip,0.7674418604651163,43
+TMIC-X (proposed),0,undervaluation,0.9764705882352941,85
+TMIC-X (proposed),0,encumbrance_conceal,0.3793103448275862,58
+TMIC-X (proposed),0,synthetic_identity,0.18584070796460178,113
+TMIC-X without unsupervised channels,0,double_sale,1.0,89
+TMIC-X without unsupervised channels,0,impersonation,0.9710144927536232,69
+TMIC-X without unsupervised channels,0,forged_poa,0.9344262295081968,61
+TMIC-X without unsupervised channels,0,circular_flip,0.7674418604651163,43
+TMIC-X without unsupervised channels,0,undervaluation,0.9764705882352941,85
+TMIC-X without unsupervised channels,0,encumbrance_conceal,0.39655172413793105,58
+TMIC-X without unsupervised channels,0,synthetic_identity,0.18584070796460178,113
+TMIC-X without supervised channels,0,double_sale,1.0,89
+TMIC-X without supervised channels,0,impersonation,0.5652173913043478,69
+TMIC-X without supervised channels,0,forged_poa,0.7377049180327869,61
+TMIC-X without supervised channels,0,circular_flip,0.6511627906976745,43
+TMIC-X without supervised channels,0,undervaluation,0.9411764705882353,85
+TMIC-X without supervised channels,0,encumbrance_conceal,0.1896551724137931,58
+TMIC-X without supervised channels,0,synthetic_identity,0.02654867256637168,113
+TMIC-X without meta-calibration,0,double_sale,1.0,89
+TMIC-X without meta-calibration,0,impersonation,0.9710144927536232,69
+TMIC-X without meta-calibration,0,forged_poa,0.9344262295081968,61
+TMIC-X without meta-calibration,0,circular_flip,0.7674418604651163,43
+TMIC-X without meta-calibration,0,undervaluation,0.9882352941176471,85
+TMIC-X without meta-calibration,0,encumbrance_conceal,0.3793103448275862,58
+TMIC-X without meta-calibration,0,synthetic_identity,0.18584070796460178,113
+TMIC-X without graph features,0,double_sale,1.0,89
+TMIC-X without graph features,0,impersonation,0.9565217391304348,69
+TMIC-X without graph features,0,forged_poa,0.9016393442622951,61
+TMIC-X without graph features,0,circular_flip,0.4418604651162791,43
+TMIC-X without graph features,0,undervaluation,0.9764705882352941,85
+TMIC-X without graph features,0,encumbrance_conceal,0.3793103448275862,58
+TMIC-X without graph features,0,synthetic_identity,0.1592920353982301,113
+TMIC-X without registry-consistency features,0,double_sale,0.449438202247191,89
+TMIC-X without registry-consistency features,0,impersonation,0.9130434782608695,69
+TMIC-X without registry-consistency features,0,forged_poa,0.8852459016393442,61
+TMIC-X without registry-consistency features,0,circular_flip,0.7674418604651163,43
+TMIC-X without registry-consistency features,0,undervaluation,0.9764705882352941,85
+TMIC-X without registry-consistency features,0,encumbrance_conceal,0.3793103448275862,58
+TMIC-X without registry-consistency features,0,synthetic_identity,0.1415929203539823,113
+Logistic regression,1,double_sale,1.0,78
+Logistic regression,1,impersonation,0.7638888888888888,72
+Logistic regression,1,forged_poa,0.7580645161290323,62
+Logistic regression,1,circular_flip,0.6551724137931034,29
+Logistic regression,1,undervaluation,0.7912087912087912,91
+Logistic regression,1,encumbrance_conceal,0.4098360655737705,61
+Logistic regression,1,synthetic_identity,0.043478260869565216,138
+TMIC v1 (single tree),1,double_sale,1.0,78
+TMIC v1 (single tree),1,impersonation,0.8888888888888888,72
+TMIC v1 (single tree),1,forged_poa,0.9032258064516129,62
+TMIC v1 (single tree),1,circular_flip,0.7586206896551724,29
+TMIC v1 (single tree),1,undervaluation,0.967032967032967,91
+TMIC v1 (single tree),1,encumbrance_conceal,0.7377049180327869,61
+TMIC v1 (single tree),1,synthetic_identity,0.18115942028985507,138
+Random forest,1,double_sale,1.0,78
+Random forest,1,impersonation,0.9861111111111112,72
+Random forest,1,forged_poa,0.967741935483871,62
+Random forest,1,circular_flip,0.7931034482758621,29
+Random forest,1,undervaluation,1.0,91
+Random forest,1,encumbrance_conceal,0.6065573770491803,61
+Random forest,1,synthetic_identity,0.10869565217391304,138
+Gradient-boosted trees,1,double_sale,1.0,78
+Gradient-boosted trees,1,impersonation,0.9861111111111112,72
+Gradient-boosted trees,1,forged_poa,0.9193548387096774,62
+Gradient-boosted trees,1,circular_flip,0.7931034482758621,29
+Gradient-boosted trees,1,undervaluation,0.989010989010989,91
+Gradient-boosted trees,1,encumbrance_conceal,0.6229508196721312,61
+Gradient-boosted trees,1,synthetic_identity,0.2028985507246377,138
+Isolation forest (unsup.),1,double_sale,0.6666666666666666,78
+Isolation forest (unsup.),1,impersonation,0.3888888888888889,72
+Isolation forest (unsup.),1,forged_poa,0.5,62
+Isolation forest (unsup.),1,circular_flip,0.06896551724137931,29
+Isolation forest (unsup.),1,undervaluation,0.04395604395604396,91
+Isolation forest (unsup.),1,encumbrance_conceal,0.16393442622950818,61
+Isolation forest (unsup.),1,synthetic_identity,0.057971014492753624,138
+Autoencoder (unsup.),1,double_sale,0.5769230769230769,78
+Autoencoder (unsup.),1,impersonation,0.4444444444444444,72
+Autoencoder (unsup.),1,forged_poa,0.6129032258064516,62
+Autoencoder (unsup.),1,circular_flip,0.6551724137931034,29
+Autoencoder (unsup.),1,undervaluation,0.8901098901098901,91
+Autoencoder (unsup.),1,encumbrance_conceal,0.21311475409836064,61
+Autoencoder (unsup.),1,synthetic_identity,0.057971014492753624,138
+TMIC-X (proposed),1,double_sale,1.0,78
+TMIC-X (proposed),1,impersonation,0.9861111111111112,72
+TMIC-X (proposed),1,forged_poa,0.9516129032258065,62
+TMIC-X (proposed),1,circular_flip,0.7931034482758621,29
+TMIC-X (proposed),1,undervaluation,0.989010989010989,91
+TMIC-X (proposed),1,encumbrance_conceal,0.6557377049180327,61
+TMIC-X (proposed),1,synthetic_identity,0.16666666666666666,138
+TMIC-X without unsupervised channels,1,double_sale,1.0,78
+TMIC-X without unsupervised channels,1,impersonation,0.9861111111111112,72
+TMIC-X without unsupervised channels,1,forged_poa,0.9354838709677419,62
+TMIC-X without unsupervised channels,1,circular_flip,0.7931034482758621,29
+TMIC-X without unsupervised channels,1,undervaluation,0.989010989010989,91
+TMIC-X without unsupervised channels,1,encumbrance_conceal,0.6885245901639344,61
+TMIC-X without unsupervised channels,1,synthetic_identity,0.2028985507246377,138
+TMIC-X without supervised channels,1,double_sale,0.6666666666666666,78
+TMIC-X without supervised channels,1,impersonation,0.4861111111111111,72
+TMIC-X without supervised channels,1,forged_poa,0.6451612903225806,62
+TMIC-X without supervised channels,1,circular_flip,0.6551724137931034,29
+TMIC-X without supervised channels,1,undervaluation,0.8461538461538461,91
+TMIC-X without supervised channels,1,encumbrance_conceal,0.2786885245901639,61
+TMIC-X without supervised channels,1,synthetic_identity,0.043478260869565216,138
+TMIC-X without meta-calibration,1,double_sale,1.0,78
+TMIC-X without meta-calibration,1,impersonation,0.9861111111111112,72
+TMIC-X without meta-calibration,1,forged_poa,0.9354838709677419,62
+TMIC-X without meta-calibration,1,circular_flip,0.7931034482758621,29
+TMIC-X without meta-calibration,1,undervaluation,0.989010989010989,91
+TMIC-X without meta-calibration,1,encumbrance_conceal,0.6721311475409836,61
+TMIC-X without meta-calibration,1,synthetic_identity,0.2028985507246377,138
+TMIC-X without graph features,1,double_sale,1.0,78
+TMIC-X without graph features,1,impersonation,0.9861111111111112,72
+TMIC-X without graph features,1,forged_poa,0.9516129032258065,62
+TMIC-X without graph features,1,circular_flip,0.41379310344827586,29
+TMIC-X without graph features,1,undervaluation,0.989010989010989,91
+TMIC-X without graph features,1,encumbrance_conceal,0.639344262295082,61
+TMIC-X without graph features,1,synthetic_identity,0.2246376811594203,138
+TMIC-X without registry-consistency features,1,double_sale,0.5769230769230769,78
+TMIC-X without registry-consistency features,1,impersonation,0.9722222222222222,72
+TMIC-X without registry-consistency features,1,forged_poa,0.9354838709677419,62
+TMIC-X without registry-consistency features,1,circular_flip,0.7931034482758621,29
+TMIC-X without registry-consistency features,1,undervaluation,0.989010989010989,91
+TMIC-X without registry-consistency features,1,encumbrance_conceal,0.6065573770491803,61
+TMIC-X without registry-consistency features,1,synthetic_identity,0.12318840579710146,138
+Logistic regression,2,double_sale,1.0,78
+Logistic regression,2,impersonation,0.8253968253968254,63
+Logistic regression,2,forged_poa,0.7547169811320755,53
+Logistic regression,2,circular_flip,0.717948717948718,39
+Logistic regression,2,undervaluation,0.7575757575757576,99
+Logistic regression,2,encumbrance_conceal,0.36666666666666664,60
+Logistic regression,2,synthetic_identity,0.057971014492753624,138
+TMIC v1 (single tree),2,double_sale,1.0,78
+TMIC v1 (single tree),2,impersonation,0.9206349206349206,63
+TMIC v1 (single tree),2,forged_poa,0.9433962264150944,53
+TMIC v1 (single tree),2,circular_flip,0.6410256410256411,39
+TMIC v1 (single tree),2,undervaluation,0.9494949494949495,99
+TMIC v1 (single tree),2,encumbrance_conceal,0.6666666666666666,60
+TMIC v1 (single tree),2,synthetic_identity,0.12318840579710146,138
+Random forest,2,double_sale,1.0,78
+Random forest,2,impersonation,0.9841269841269841,63
+Random forest,2,forged_poa,1.0,53
+Random forest,2,circular_flip,0.6923076923076923,39
+Random forest,2,undervaluation,0.98989898989899,99
+Random forest,2,encumbrance_conceal,0.48333333333333334,60
+Random forest,2,synthetic_identity,0.17391304347826086,138
+Gradient-boosted trees,2,double_sale,1.0,78
+Gradient-boosted trees,2,impersonation,0.9841269841269841,63
+Gradient-boosted trees,2,forged_poa,1.0,53
+Gradient-boosted trees,2,circular_flip,0.7435897435897436,39
+Gradient-boosted trees,2,undervaluation,0.9797979797979798,99
+Gradient-boosted trees,2,encumbrance_conceal,0.5333333333333333,60
+Gradient-boosted trees,2,synthetic_identity,0.16666666666666666,138
+Isolation forest (unsup.),2,double_sale,0.5897435897435898,78
+Isolation forest (unsup.),2,impersonation,0.3333333333333333,63
+Isolation forest (unsup.),2,forged_poa,0.4716981132075472,53
+Isolation forest (unsup.),2,circular_flip,0.02564102564102564,39
+Isolation forest (unsup.),2,undervaluation,0.030303030303030304,99
+Isolation forest (unsup.),2,encumbrance_conceal,0.11666666666666667,60
+Isolation forest (unsup.),2,synthetic_identity,0.050724637681159424,138
+Autoencoder (unsup.),2,double_sale,1.0,78
+Autoencoder (unsup.),2,impersonation,0.2222222222222222,63
+Autoencoder (unsup.),2,forged_poa,0.33962264150943394,53
+Autoencoder (unsup.),2,circular_flip,0.6923076923076923,39
+Autoencoder (unsup.),2,undervaluation,0.7575757575757576,99
+Autoencoder (unsup.),2,encumbrance_conceal,0.4666666666666667,60
+Autoencoder (unsup.),2,synthetic_identity,0.036231884057971016,138
+TMIC-X (proposed),2,double_sale,1.0,78
+TMIC-X (proposed),2,impersonation,0.9682539682539683,63
+TMIC-X (proposed),2,forged_poa,1.0,53
+TMIC-X (proposed),2,circular_flip,0.717948717948718,39
+TMIC-X (proposed),2,undervaluation,0.9696969696969697,99
+TMIC-X (proposed),2,encumbrance_conceal,0.5666666666666667,60
+TMIC-X (proposed),2,synthetic_identity,0.16666666666666666,138
+TMIC-X without unsupervised channels,2,double_sale,1.0,78
+TMIC-X without unsupervised channels,2,impersonation,0.9841269841269841,63
+TMIC-X without unsupervised channels,2,forged_poa,1.0,53
+TMIC-X without unsupervised channels,2,circular_flip,0.7435897435897436,39
+TMIC-X without unsupervised channels,2,undervaluation,0.98989898989899,99
+TMIC-X without unsupervised channels,2,encumbrance_conceal,0.5333333333333333,60
+TMIC-X without unsupervised channels,2,synthetic_identity,0.16666666666666666,138
+TMIC-X without supervised channels,2,double_sale,1.0,78
+TMIC-X without supervised channels,2,impersonation,0.25396825396825395,63
+TMIC-X without supervised channels,2,forged_poa,0.33962264150943394,53
+TMIC-X without supervised channels,2,circular_flip,0.6923076923076923,39
+TMIC-X without supervised channels,2,undervaluation,0.5252525252525253,99
+TMIC-X without supervised channels,2,encumbrance_conceal,0.45,60
+TMIC-X without supervised channels,2,synthetic_identity,0.028985507246376812,138
+TMIC-X without meta-calibration,2,double_sale,1.0,78
+TMIC-X without meta-calibration,2,impersonation,0.9841269841269841,63
+TMIC-X without meta-calibration,2,forged_poa,1.0,53
+TMIC-X without meta-calibration,2,circular_flip,0.7435897435897436,39
+TMIC-X without meta-calibration,2,undervaluation,1.0,99
+TMIC-X without meta-calibration,2,encumbrance_conceal,0.5666666666666667,60
+TMIC-X without meta-calibration,2,synthetic_identity,0.17391304347826086,138
+TMIC-X without graph features,2,double_sale,1.0,78
+TMIC-X without graph features,2,impersonation,0.9682539682539683,63
+TMIC-X without graph features,2,forged_poa,1.0,53
+TMIC-X without graph features,2,circular_flip,0.20512820512820512,39
+TMIC-X without graph features,2,undervaluation,0.9494949494949495,99
+TMIC-X without graph features,2,encumbrance_conceal,0.5,60
+TMIC-X without graph features,2,synthetic_identity,0.1956521739130435,138
+TMIC-X without registry-consistency features,2,double_sale,0.47435897435897434,78
+TMIC-X without registry-consistency features,2,impersonation,0.9682539682539683,63
+TMIC-X without registry-consistency features,2,forged_poa,1.0,53
+TMIC-X without registry-consistency features,2,circular_flip,0.717948717948718,39
+TMIC-X without registry-consistency features,2,undervaluation,0.9494949494949495,99
+TMIC-X without registry-consistency features,2,encumbrance_conceal,0.43333333333333335,60
+TMIC-X without registry-consistency features,2,synthetic_identity,0.15942028985507245,138
+Logistic regression,3,double_sale,1.0,78
+Logistic regression,3,impersonation,0.8260869565217391,69
+Logistic regression,3,forged_poa,0.7666666666666667,60
+Logistic regression,3,circular_flip,0.6363636363636364,33
+Logistic regression,3,undervaluation,0.8260869565217391,92
+Logistic regression,3,encumbrance_conceal,0.4657534246575342,73
+Logistic regression,3,synthetic_identity,0.07142857142857142,154
+TMIC v1 (single tree),3,double_sale,1.0,78
+TMIC v1 (single tree),3,impersonation,0.8695652173913043,69
+TMIC v1 (single tree),3,forged_poa,0.8666666666666667,60
+TMIC v1 (single tree),3,circular_flip,0.6666666666666666,33
+TMIC v1 (single tree),3,undervaluation,0.967391304347826,92
+TMIC v1 (single tree),3,encumbrance_conceal,0.6575342465753424,73
+TMIC v1 (single tree),3,synthetic_identity,0.14285714285714285,154
+Random forest,3,double_sale,1.0,78
+Random forest,3,impersonation,0.9855072463768116,69
+Random forest,3,forged_poa,0.9833333333333333,60
+Random forest,3,circular_flip,0.696969696969697,33
+Random forest,3,undervaluation,0.9891304347826086,92
+Random forest,3,encumbrance_conceal,0.5342465753424658,73
+Random forest,3,synthetic_identity,0.2077922077922078,154
+Gradient-boosted trees,3,double_sale,1.0,78
+Gradient-boosted trees,3,impersonation,0.9710144927536232,69
+Gradient-boosted trees,3,forged_poa,0.9333333333333333,60
+Gradient-boosted trees,3,circular_flip,0.6666666666666666,33
+Gradient-boosted trees,3,undervaluation,0.967391304347826,92
+Gradient-boosted trees,3,encumbrance_conceal,0.5068493150684932,73
+Gradient-boosted trees,3,synthetic_identity,0.18831168831168832,154
+Isolation forest (unsup.),3,double_sale,0.782051282051282,78
+Isolation forest (unsup.),3,impersonation,0.2318840579710145,69
+Isolation forest (unsup.),3,forged_poa,0.4,60
+Isolation forest (unsup.),3,circular_flip,0.0,33
+Isolation forest (unsup.),3,undervaluation,0.010869565217391304,92
+Isolation forest (unsup.),3,encumbrance_conceal,0.2465753424657534,73
+Isolation forest (unsup.),3,synthetic_identity,0.03896103896103896,154
+Autoencoder (unsup.),3,double_sale,0.4230769230769231,78
+Autoencoder (unsup.),3,impersonation,0.5507246376811594,69
+Autoencoder (unsup.),3,forged_poa,0.5666666666666667,60
+Autoencoder (unsup.),3,circular_flip,0.6363636363636364,33
+Autoencoder (unsup.),3,undervaluation,0.5217391304347826,92
+Autoencoder (unsup.),3,encumbrance_conceal,0.1095890410958904,73
+Autoencoder (unsup.),3,synthetic_identity,0.07792207792207792,154
+TMIC-X (proposed),3,double_sale,1.0,78
+TMIC-X (proposed),3,impersonation,0.9710144927536232,69
+TMIC-X (proposed),3,forged_poa,0.9666666666666667,60
+TMIC-X (proposed),3,circular_flip,0.7272727272727273,33
+TMIC-X (proposed),3,undervaluation,0.967391304347826,92
+TMIC-X (proposed),3,encumbrance_conceal,0.4931506849315068,73
+TMIC-X (proposed),3,synthetic_identity,0.2012987012987013,154
+TMIC-X without unsupervised channels,3,double_sale,1.0,78
+TMIC-X without unsupervised channels,3,impersonation,0.9710144927536232,69
+TMIC-X without unsupervised channels,3,forged_poa,0.9333333333333333,60
+TMIC-X without unsupervised channels,3,circular_flip,0.6666666666666666,33
+TMIC-X without unsupervised channels,3,undervaluation,0.967391304347826,92
+TMIC-X without unsupervised channels,3,encumbrance_conceal,0.5068493150684932,73
+TMIC-X without unsupervised channels,3,synthetic_identity,0.19480519480519481,154
+TMIC-X without supervised channels,3,double_sale,0.4358974358974359,78
+TMIC-X without supervised channels,3,impersonation,0.6231884057971014,69
+TMIC-X without supervised channels,3,forged_poa,0.5666666666666667,60
+TMIC-X without supervised channels,3,circular_flip,0.6363636363636364,33
+TMIC-X without supervised channels,3,undervaluation,0.5,92
+TMIC-X without supervised channels,3,encumbrance_conceal,0.136986301369863,73
+TMIC-X without supervised channels,3,synthetic_identity,0.06493506493506493,154
+TMIC-X without meta-calibration,3,double_sale,1.0,78
+TMIC-X without meta-calibration,3,impersonation,0.9710144927536232,69
+TMIC-X without meta-calibration,3,forged_poa,0.9666666666666667,60
+TMIC-X without meta-calibration,3,circular_flip,0.696969696969697,33
+TMIC-X without meta-calibration,3,undervaluation,0.9782608695652174,92
+TMIC-X without meta-calibration,3,encumbrance_conceal,0.5205479452054794,73
+TMIC-X without meta-calibration,3,synthetic_identity,0.18831168831168832,154
+TMIC-X without graph features,3,double_sale,1.0,78
+TMIC-X without graph features,3,impersonation,0.9710144927536232,69
+TMIC-X without graph features,3,forged_poa,0.9666666666666667,60
+TMIC-X without graph features,3,circular_flip,0.21212121212121213,33
+TMIC-X without graph features,3,undervaluation,0.967391304347826,92
+TMIC-X without graph features,3,encumbrance_conceal,0.5068493150684932,73
+TMIC-X without graph features,3,synthetic_identity,0.2012987012987013,154
+TMIC-X without registry-consistency features,3,double_sale,0.5512820512820513,78
+TMIC-X without registry-consistency features,3,impersonation,0.927536231884058,69
+TMIC-X without registry-consistency features,3,forged_poa,0.9333333333333333,60
+TMIC-X without registry-consistency features,3,circular_flip,0.6666666666666666,33
+TMIC-X without registry-consistency features,3,undervaluation,0.9565217391304348,92
+TMIC-X without registry-consistency features,3,encumbrance_conceal,0.410958904109589,73
+TMIC-X without registry-consistency features,3,synthetic_identity,0.17532467532467533,154
+Logistic regression,4,double_sale,1.0,88
+Logistic regression,4,impersonation,0.7777777777777778,72
+Logistic regression,4,forged_poa,0.7794117647058824,68
+Logistic regression,4,circular_flip,0.6829268292682927,41
+Logistic regression,4,undervaluation,0.7311827956989247,93
+Logistic regression,4,encumbrance_conceal,0.5161290322580645,62
+Logistic regression,4,synthetic_identity,0.1015625,128
+TMIC v1 (single tree),4,double_sale,1.0,88
+TMIC v1 (single tree),4,impersonation,0.8333333333333334,72
+TMIC v1 (single tree),4,forged_poa,0.8823529411764706,68
+TMIC v1 (single tree),4,circular_flip,0.7804878048780488,41
+TMIC v1 (single tree),4,undervaluation,0.9139784946236559,93
+TMIC v1 (single tree),4,encumbrance_conceal,0.6290322580645161,62
+TMIC v1 (single tree),4,synthetic_identity,0.15625,128
+Random forest,4,double_sale,1.0,88
+Random forest,4,impersonation,0.9444444444444444,72
+Random forest,4,forged_poa,0.9852941176470589,68
+Random forest,4,circular_flip,0.7804878048780488,41
+Random forest,4,undervaluation,0.978494623655914,93
+Random forest,4,encumbrance_conceal,0.5,62
+Random forest,4,synthetic_identity,0.1796875,128
+Gradient-boosted trees,4,double_sale,1.0,88
+Gradient-boosted trees,4,impersonation,0.9305555555555556,72
+Gradient-boosted trees,4,forged_poa,0.9852941176470589,68
+Gradient-boosted trees,4,circular_flip,0.7804878048780488,41
+Gradient-boosted trees,4,undervaluation,0.956989247311828,93
+Gradient-boosted trees,4,encumbrance_conceal,0.5483870967741935,62
+Gradient-boosted trees,4,synthetic_identity,0.125,128
+Isolation forest (unsup.),4,double_sale,0.625,88
+Isolation forest (unsup.),4,impersonation,0.2916666666666667,72
+Isolation forest (unsup.),4,forged_poa,0.47058823529411764,68
+Isolation forest (unsup.),4,circular_flip,0.0975609756097561,41
+Isolation forest (unsup.),4,undervaluation,0.043010752688172046,93
+Isolation forest (unsup.),4,encumbrance_conceal,0.24193548387096775,62
+Isolation forest (unsup.),4,synthetic_identity,0.0703125,128
+Autoencoder (unsup.),4,double_sale,1.0,88
+Autoencoder (unsup.),4,impersonation,0.2222222222222222,72
+Autoencoder (unsup.),4,forged_poa,0.6617647058823529,68
+Autoencoder (unsup.),4,circular_flip,0.6341463414634146,41
+Autoencoder (unsup.),4,undervaluation,0.8064516129032258,93
+Autoencoder (unsup.),4,encumbrance_conceal,0.41935483870967744,62
+Autoencoder (unsup.),4,synthetic_identity,0.0546875,128
+TMIC-X (proposed),4,double_sale,1.0,88
+TMIC-X (proposed),4,impersonation,0.9305555555555556,72
+TMIC-X (proposed),4,forged_poa,0.9852941176470589,68
+TMIC-X (proposed),4,circular_flip,0.7804878048780488,41
+TMIC-X (proposed),4,undervaluation,0.956989247311828,93
+TMIC-X (proposed),4,encumbrance_conceal,0.5645161290322581,62
+TMIC-X (proposed),4,synthetic_identity,0.1328125,128
+TMIC-X without unsupervised channels,4,double_sale,1.0,88
+TMIC-X without unsupervised channels,4,impersonation,0.9305555555555556,72
+TMIC-X without unsupervised channels,4,forged_poa,0.9852941176470589,68
+TMIC-X without unsupervised channels,4,circular_flip,0.7804878048780488,41
+TMIC-X without unsupervised channels,4,undervaluation,0.956989247311828,93
+TMIC-X without unsupervised channels,4,encumbrance_conceal,0.532258064516129,62
+TMIC-X without unsupervised channels,4,synthetic_identity,0.125,128
+TMIC-X without supervised channels,4,double_sale,1.0,88
+TMIC-X without supervised channels,4,impersonation,0.2222222222222222,72
+TMIC-X without supervised channels,4,forged_poa,0.6617647058823529,68
+TMIC-X without supervised channels,4,circular_flip,0.6341463414634146,41
+TMIC-X without supervised channels,4,undervaluation,0.7956989247311828,93
+TMIC-X without supervised channels,4,encumbrance_conceal,0.41935483870967744,62
+TMIC-X without supervised channels,4,synthetic_identity,0.0546875,128
+TMIC-X without meta-calibration,4,double_sale,1.0,88
+TMIC-X without meta-calibration,4,impersonation,0.9305555555555556,72
+TMIC-X without meta-calibration,4,forged_poa,0.9852941176470589,68
+TMIC-X without meta-calibration,4,circular_flip,0.7804878048780488,41
+TMIC-X without meta-calibration,4,undervaluation,0.956989247311828,93
+TMIC-X without meta-calibration,4,encumbrance_conceal,0.532258064516129,62
+TMIC-X without meta-calibration,4,synthetic_identity,0.125,128
+TMIC-X without graph features,4,double_sale,1.0,88
+TMIC-X without graph features,4,impersonation,0.9305555555555556,72
+TMIC-X without graph features,4,forged_poa,0.9852941176470589,68
+TMIC-X without graph features,4,circular_flip,0.5609756097560976,41
+TMIC-X without graph features,4,undervaluation,0.956989247311828,93
+TMIC-X without graph features,4,encumbrance_conceal,0.5967741935483871,62
+TMIC-X without graph features,4,synthetic_identity,0.1328125,128
+TMIC-X without registry-consistency features,4,double_sale,0.45454545454545453,88
+TMIC-X without registry-consistency features,4,impersonation,0.9166666666666666,72
+TMIC-X without registry-consistency features,4,forged_poa,0.9705882352941176,68
+TMIC-X without registry-consistency features,4,circular_flip,0.7804878048780488,41
+TMIC-X without registry-consistency features,4,undervaluation,0.956989247311828,93
+TMIC-X without registry-consistency features,4,encumbrance_conceal,0.5,62
+TMIC-X without registry-consistency features,4,synthetic_identity,0.1328125,128

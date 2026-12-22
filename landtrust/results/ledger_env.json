@@ -1,0 +1,7 @@
+{
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "cryptography": "50.0.1",
+  "cpu_count": 2
+}

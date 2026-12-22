@@ -1,0 +1,8 @@
+scenario,submitted,admitted,admitted_rate
+legitimate,300,300,1.0
+double_sale,300,0,0.0
+replay,300,0,0.0
+two_endorsements_only,300,0,0.0
+forged_endorsements,300,0,0.0
+ai_block_no_override,300,0,0.0
+ai_block_with_override,300,300,1.0

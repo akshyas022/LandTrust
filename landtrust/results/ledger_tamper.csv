@@ -1,0 +1,9 @@
+attack,description,trials,detection_rate,localised_to_block
+edit_field,change one field (e.g. buyer commitment) of a committed record,100,1.0,1.0
+edit_and_fix_merkle,edit a record and recompute the block Merkle root and hash,100,1.0,1.0
+delete_record,remove one committed record from a block,100,1.0,1.0
+reorder_records,swap two records inside a block,100,1.0,1.0
+insert_forged_record,insert a record with forged endorsements,100,1.0,1.0
+replay_record,duplicate a committed record into a later block,100,1.0,1.0
+replace_block,rebuild an entire block with new contents and re-link successors,100,1.0,1.0
+truncate_tail,drop the most recent blocks from one replica,100,1.0,

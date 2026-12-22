@@ -1,0 +1,31 @@
+{
+  "n_rows": 86478,
+  "n_train": 51967,
+  "n_val": 8585,
+  "n_cal": 8614,
+  "n_test": 17312,
+  "fraud_rate_true": 0.03074770461851569,
+  "fraud_rate_recorded": 0.02982261384398344,
+  "undiscovered": 80,
+  "typology_counts": {
+    "legitimate": 83819,
+    "undervaluation": 593,
+    "double_sale": 508,
+    "impersonation": 426,
+    "encumbrance_conceal": 384,
+    "forged_poa": 364,
+    "circular_flip": 271,
+    "synthetic_identity": 113
+  },
+  "test_frauds": 518,
+  "test_typology_counts": {
+    "legitimate": 16794,
+    "synthetic_identity": 113,
+    "double_sale": 89,
+    "undervaluation": 85,
+    "impersonation": 69,
+    "forged_poa": 61,
+    "encumbrance_conceal": 58,
+    "circular_flip": 43
+  }
+}
